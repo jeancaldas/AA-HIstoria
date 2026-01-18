@@ -1,0 +1,7 @@
+{
+  "name": "EduQuest - Gamified Learning",
+  "description": "A high-fidelity gamified study application featuring streak systems, experience points, and an AI tutor powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
